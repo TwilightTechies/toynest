@@ -67,7 +67,7 @@ async function EditProduct({ params, searchParams }: PageProps<"/admin/products/
         )}
       </p>
       {notice && (
-        <p role="status" className="mt-4 rounded-xl bg-sage-soft px-4 py-3 text-sm font-semibold text-sage-strong">
+        <p role="status" className="mt-4 rounded-xl bg-tint-soft px-4 py-3 text-sm font-semibold text-tint-strong">
           {notice}
         </p>
       )}

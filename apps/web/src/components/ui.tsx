@@ -29,9 +29,9 @@ export const labelClass = "flex flex-col gap-1.5 text-xs font-semibold uppercase
 
 export const cardClass = "rounded-2xl border border-border bg-surface-raised";
 
-export function Badge({ children, tone = "sage" }: { children: React.ReactNode; tone?: "sage" | "neutral" }) {
+export function Badge({ children, tone = "tint" }: { children: React.ReactNode; tone?: "tint" | "neutral" }) {
   const tones = {
-    sage: "bg-sage-soft text-sage-strong",
+    tint: "bg-tint-soft text-tint-strong",
     neutral: "bg-surface text-muted",
   };
   return (
@@ -43,7 +43,7 @@ export function Badge({ children, tone = "sage" }: { children: React.ReactNode; 
 
 export function SectionHeading({ children, id }: { children: React.ReactNode; id?: string }) {
   return (
-    <h2 id={id} className="font-display text-2xl font-semibold tracking-tight">
+    <h2 id={id} className="font-display text-2xl font-bold tracking-tight">
       {children}
     </h2>
   );

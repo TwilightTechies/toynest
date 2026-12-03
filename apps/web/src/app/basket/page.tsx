@@ -76,7 +76,7 @@ function Line({ line }: { line: BasketLineView }) {
             {line.unitPrice && <p className="mt-0.5 text-sm text-muted">{line.unitPrice} each</p>}
             {!line.available && <p className="mt-0.5 text-sm font-semibold text-accent">No longer available</p>}
             {line.stockNote && (
-              <p className={`mt-0.5 text-sm font-semibold ${line.overStock ? "text-accent" : "text-sage-strong"}`}>
+              <p className={`mt-0.5 text-sm font-semibold ${line.overStock ? "text-accent" : "text-tint-strong"}`}>
                 {line.stockNote}
                 {line.overStock && " (reduce the quantity to check out)"}
               </p>

@@ -67,7 +67,7 @@ async function OrderList({ searchParams }: Pick<PageProps<"/admin/orders">, "sea
             </span>
             <span className="text-sm tabular-nums">{formatMoney(order.totalMinor, order.currency)}</span>
             <span className="text-sm text-muted">{paymentText(order)}</span>
-            <Badge tone={order.status === "placed" || order.status === "delivered" ? "sage" : "neutral"}>{statusText[order.status]}</Badge>
+            <Badge tone={order.status === "placed" || order.status === "delivered" ? "tint" : "neutral"}>{statusText[order.status]}</Badge>
           </li>
         ))}
       </ul>

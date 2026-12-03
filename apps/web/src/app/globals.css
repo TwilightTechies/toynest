@@ -1,28 +1,28 @@
 @import "tailwindcss";
 
 /*
- * ToyNest design tokens ("warm natural", ADR-013).
+ * ToyNest design tokens ("red & white", replaces "warm natural" of ADR-013; see ADR-024).
  * Components use the semantic names (bg-surface, text-muted, bg-accent…), never raw colours,
  * so a palette change happens here only. Contrast (WCAG AA, 4.5:1 for body text) checked per pair:
- *   foreground/background 14.3 · muted/background 5.9 · muted/surface 5.3
- *   accent (links) /background 5.5 · accent-foreground/accent (buttons) 5.9 · sage-strong/sage-soft 4.9
- *   dark: foreground 14.9 · muted 7.4 · accent 6.8 · accent-foreground/accent 6.8
- * --color-terracotta (#C2562F) is decorative only: 4.2:1 on cream is too low for text.
+ *   light: foreground/background 17.4 · muted/background 6.7 · muted/surface 6.1
+ *          accent/background 5.0 · accent/surface 4.6 · accent-foreground/accent 5.0 · tint-strong/tint-soft 5.6
+ *   dark:  foreground 16.9 · muted 8.8 · accent 6.6 · accent-foreground/accent 6.6 · tint-strong/tint-soft 8.1
+ * --color-decor (#E53935, the brighter sample red) is decorative only: 4.2:1 on white is too low for text.
  */
 :root {
-  --background: #fbf7f0; /* cream */
-  --foreground: #2b2420; /* warm charcoal */
-  --surface: #f3eadb; /* sand: cards, hero, image tiles */
+  --background: #ffffff;
+  --foreground: #1a1a1a; /* near-black */
+  --surface: #fbf3f3; /* faint blush: cards, image tiles, hovers */
   --surface-raised: #ffffff;
-  --muted: #6b5e54;
-  --border: #e4d8c6;
-  --border-strong: #c9b8a2;
-  --accent: #a8461f; /* deep terracotta: links, primary buttons */
-  --accent-hover: #8f3a18;
+  --muted: #5c5c5c;
+  --border: #ececec;
+  --border-strong: #cfcfcf;
+  --accent: #d32f2f; /* red: links, primary buttons */
+  --accent-hover: #b71c1c;
   --accent-foreground: #ffffff;
-  --sage-soft: #e3ebdf;
-  --sage-strong: #4f6b47;
-  --focus: #a8461f;
+  --tint-soft: #fde8e8; /* pale red: badges, status notes */
+  --tint-strong: #b71c1c;
+  --focus: #d32f2f;
   color-scheme: light;
 }
 
@@ -37,37 +37,37 @@
  */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --background: #1c1714;
-    --foreground: #f3eadb;
-    --surface: #26201b;
-    --surface-raised: #2e2620;
-    --muted: #b3a596;
-    --border: #3a3029;
-    --border-strong: #5a4b40;
-    --accent: #e8865e;
-    --accent-hover: #f09a75;
-    --accent-foreground: #1c1714;
-    --sage-soft: #26302a;
-    --sage-strong: #a9c29f;
-    --focus: #e8865e;
+    --background: #141414;
+    --foreground: #f5f5f5;
+    --surface: #1f1f1f;
+    --surface-raised: #262626;
+    --muted: #b3b3b3;
+    --border: #333333;
+    --border-strong: #555555;
+    --accent: #ff6b6b;
+    --accent-hover: #ff8a8a;
+    --accent-foreground: #141414;
+    --tint-soft: #3b1c1c;
+    --tint-strong: #ffa3a3;
+    --focus: #ff6b6b;
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --background: #1c1714;
-  --foreground: #f3eadb;
-  --surface: #26201b;
-  --surface-raised: #2e2620;
-  --muted: #b3a596;
-  --border: #3a3029;
-  --border-strong: #5a4b40;
-  --accent: #e8865e;
-  --accent-hover: #f09a75;
-  --accent-foreground: #1c1714;
-  --sage-soft: #26302a;
-  --sage-strong: #a9c29f;
-  --focus: #e8865e;
+  --background: #141414;
+  --foreground: #f5f5f5;
+  --surface: #1f1f1f;
+  --surface-raised: #262626;
+  --muted: #b3b3b3;
+  --border: #333333;
+  --border-strong: #555555;
+  --accent: #ff6b6b;
+  --accent-hover: #ff8a8a;
+  --accent-foreground: #141414;
+  --tint-soft: #3b1c1c;
+  --tint-strong: #ffa3a3;
+  --focus: #ff6b6b;
   color-scheme: dark;
 }
 
@@ -94,12 +94,12 @@
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
   --color-accent-foreground: var(--accent-foreground);
-  --color-sage-soft: var(--sage-soft);
-  --color-sage-strong: var(--sage-strong);
+  --color-tint-soft: var(--tint-soft);
+  --color-tint-strong: var(--tint-strong);
   --color-focus: var(--focus);
-  --color-terracotta: #c2562f;
+  --color-decor: #e53935;
   --font-sans: var(--font-nunito);
-  --font-display: var(--font-fraunces);
+  --font-display: var(--font-poppins);
   --font-mono: var(--font-geist-mono);
 }
 
