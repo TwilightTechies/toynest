@@ -44,7 +44,7 @@ export function PhotosCard({
       <p className="text-sm text-muted">The first photo is the main one: it appears on product cards and first on the product page.</p>
 
       {notice && notices[notice] && (
-        <p role="status" className="rounded-xl bg-sage-soft px-4 py-3 text-sm font-semibold text-sage-strong">
+        <p role="status" className="rounded-xl bg-tint-soft px-4 py-3 text-sm font-semibold text-tint-strong">
           {notices[notice]}
         </p>
       )}
@@ -62,7 +62,7 @@ export function PhotosCard({
                 {/* eslint-disable-next-line @next/next/no-img-element -- pre-sized at upload (ADR-017) */}
                 <img src={photo.urls.small} alt="" loading="lazy" className="h-full w-full object-contain" />
                 <span className="absolute left-2 top-2">
-                  <Badge tone={index === 0 ? "sage" : "neutral"}>{index === 0 ? "Main photo" : `Photo ${index + 1}`}</Badge>
+                  <Badge tone={index === 0 ? "tint" : "neutral"}>{index === 0 ? "Main photo" : `Photo ${index + 1}`}</Badge>
                 </span>
               </div>
 

@@ -36,7 +36,7 @@ export default function Home() {
     <main className="mx-auto w-full max-w-6xl px-4 py-6 sm:py-10">
       <section className="relative overflow-hidden rounded-3xl bg-surface px-6 py-12 sm:px-12 sm:py-16">
         <div className="relative z-10 max-w-xl">
-          <p className="text-sm font-semibold uppercase tracking-wide text-sage-strong">Made to be played with</p>
+          <p className="text-sm font-semibold uppercase tracking-wide text-tint-strong">Made to be played with</p>
           <h1 className="mt-3 font-display text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
             Toys worth keeping.
           </h1>

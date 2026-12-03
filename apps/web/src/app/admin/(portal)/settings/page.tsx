@@ -43,7 +43,7 @@ async function Settings({ searchParams }: Pick<PageProps<"/admin/settings">, "se
           <h2 id="otp-heading" className="font-display text-xl font-semibold">
             Mobile number sign-in
           </h2>
-          <Badge tone={settings.phoneOtpEnabled ? "sage" : "neutral"}>{settings.phoneOtpEnabled ? "On" : "Off"}</Badge>
+          <Badge tone={settings.phoneOtpEnabled ? "tint" : "neutral"}>{settings.phoneOtpEnabled ? "On" : "Off"}</Badge>
         </div>
         <p className="mt-2 text-sm text-muted">
           Shoppers sign in with a 6-digit code sent to their mobile, on the sign-in page and at checkout. When it&apos;s off, the

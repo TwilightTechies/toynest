@@ -10,7 +10,7 @@ const stroke = { stroke: "currentColor", strokeWidth: 3, strokeLinecap: "round",
 const arts: Record<string, Art> = {
   // Puzzle piece
   "educational-toys": {
-    tint: "bg-surface text-terracotta",
+    tint: "bg-surface text-decor",
     icon: (
       <path
         {...stroke}
@@ -20,7 +20,7 @@ const arts: Record<string, Art> = {
   },
   // Train engine
   "personalised-toys": {
-    tint: "bg-sage-soft text-sage-strong",
+    tint: "bg-tint-soft text-tint-strong",
     icon: (
       <g {...stroke}>
         <path d="M14 46V30h16V20h14v26Z" />
@@ -33,7 +33,7 @@ const arts: Record<string, Art> = {
   },
   // Robot head
   "small-toys": {
-    tint: "bg-surface text-sage-strong",
+    tint: "bg-surface text-tint-strong",
     icon: (
       <g {...stroke}>
         <rect x="18" y="22" width="36" height="28" rx="6" />
@@ -45,7 +45,7 @@ const arts: Record<string, Art> = {
   },
   // Crayon
   stationery: {
-    tint: "bg-sage-soft text-terracotta",
+    tint: "bg-tint-soft text-decor",
     icon: (
       <g {...stroke}>
         <path d="M18 50 46 22l6 6-28 28h-6Z" />

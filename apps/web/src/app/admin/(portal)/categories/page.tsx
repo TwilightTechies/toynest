@@ -33,7 +33,7 @@ async function CategoryList({ searchParams }: Pick<PageProps<"/admin/categories"
   return (
     <>
       {deleted === "1" && (
-        <p role="status" className="mt-4 rounded-xl bg-sage-soft px-4 py-3 text-sm font-semibold text-sage-strong">
+        <p role="status" className="mt-4 rounded-xl bg-tint-soft px-4 py-3 text-sm font-semibold text-tint-strong">
           Category deleted.
         </p>
       )}
@@ -48,7 +48,7 @@ async function CategoryList({ searchParams }: Pick<PageProps<"/admin/categories"
                 Menu: {menuLabelOf(category)} · {category.productCount} {category.productCount === 1 ? "product" : "products"}
               </p>
             </div>
-            <Badge tone={category.visible ? "sage" : "neutral"}>{category.visible ? "Shown" : "Hidden"}</Badge>
+            <Badge tone={category.visible ? "tint" : "neutral"}>{category.visible ? "Shown" : "Hidden"}</Badge>
             <div className="flex gap-2">
               {(["up", "down"] as const).map((direction) => (
                 <form key={direction} action={moveCategory}>

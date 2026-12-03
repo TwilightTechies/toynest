@@ -31,7 +31,7 @@ async function Confirmation({ params }: Pick<PageProps<"/checkout/confirmation/[
 
   return (
     <>
-      <div className="rounded-2xl bg-sage-soft p-5 text-sage-strong">
+      <div className="rounded-2xl bg-tint-soft p-5 text-tint-strong">
         <p className="text-sm font-semibold">Thank you, {details.name.split(" ")[0]}!</p>
         <h1 className="mt-1 font-display text-3xl font-semibold tracking-tight">Order {order.orderNumber} is confirmed</h1>
         <p className="mt-2 text-sm">
@@ -47,7 +47,7 @@ async function Confirmation({ params }: Pick<PageProps<"/checkout/confirmation/[
           <h2 id="items-heading" className="font-display text-xl font-semibold">
             Your order
           </h2>
-          <Badge tone={order.paymentStatus === "paid" ? "sage" : "neutral"}>{paymentStatusText[order.paymentStatus]}</Badge>
+          <Badge tone={order.paymentStatus === "paid" ? "tint" : "neutral"}>{paymentStatusText[order.paymentStatus]}</Badge>
         </div>
         <ul className="mt-3 flex flex-col gap-2 text-sm">
           {order.lines.map((line, index) => (

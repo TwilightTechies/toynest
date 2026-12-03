@@ -43,7 +43,7 @@ async function Pay({ params }: Pick<PageProps<"/checkout/pay/[orderId]">, "param
       </section>
 
       {waiting ? (
-        <section role="status" className="rounded-xl bg-sage-soft p-5 text-sage-strong">
+        <section role="status" className="rounded-xl bg-tint-soft p-5 text-tint-strong">
           <h2 className="font-semibold">Waiting for your bank</h2>
           <p className="mt-1 text-sm">
             Your bank hasn&apos;t confirmed the payment yet. This usually takes a few seconds; please don&apos;t pay again.

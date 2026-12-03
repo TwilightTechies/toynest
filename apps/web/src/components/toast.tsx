@@ -25,7 +25,7 @@ export function Toast({ message, clearParam, durationMs = 6000 }: { message: str
     <div
       role="status"
       aria-live="polite"
-      className="fixed inset-x-4 bottom-4 z-50 mx-auto flex max-w-md items-center gap-3 rounded-xl border border-border bg-sage-soft px-4 py-3 text-sm font-semibold text-sage-strong shadow-lg sm:inset-x-auto sm:right-6 sm:bottom-6"
+      className="fixed inset-x-4 bottom-4 z-50 mx-auto flex max-w-md items-center gap-3 rounded-xl border border-border bg-tint-soft px-4 py-3 text-sm font-semibold text-tint-strong shadow-lg sm:inset-x-auto sm:right-6 sm:bottom-6"
     >
       <span className="flex-1">{message}</span>
       <button

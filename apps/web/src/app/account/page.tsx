@@ -43,7 +43,7 @@ async function Account({ searchParams }: Pick<PageProps<"/account">, "searchPara
         </form>
       </div>
       {password === "changed" && (
-        <p role="status" className="mt-4 rounded-xl bg-sage-soft px-4 py-3 text-sm text-sage-strong">
+        <p role="status" className="mt-4 rounded-xl bg-tint-soft px-4 py-3 text-sm text-tint-strong">
           Your password has been changed.
         </p>
       )}

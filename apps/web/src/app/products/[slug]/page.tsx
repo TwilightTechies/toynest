@@ -99,7 +99,7 @@ async function Purchase({ product }: { product: ProductDetail }) {
   return (
     <>
       {state.kind === "low" && (
-        <p className="mt-4 text-sm font-semibold text-sage-strong">Only {state.units} left</p>
+        <p className="mt-4 text-sm font-semibold text-tint-strong">Only {state.units} left</p>
       )}
       <AddToBasketForm
         slug={product.slug}

@@ -42,7 +42,7 @@ async function EditCategory({ params, searchParams }: PageProps<"/admin/categori
     <>
       <div className="mt-3 flex flex-wrap items-center gap-3">
         <h1 className="font-display text-3xl font-semibold tracking-tight">{category.name}</h1>
-        <Badge tone={category.visible ? "sage" : "neutral"}>{category.visible ? "Shown" : "Hidden"}</Badge>
+        <Badge tone={category.visible ? "tint" : "neutral"}>{category.visible ? "Shown" : "Hidden"}</Badge>
       </div>
       <p className="mt-1 text-sm text-muted">
         <Link href={`/admin/products?category=${category.id}`} className="font-semibold text-accent hover:underline">
@@ -58,7 +58,7 @@ async function EditCategory({ params, searchParams }: PageProps<"/admin/categori
         )}
       </p>
       {notice && (
-        <p role="status" className="mt-4 rounded-xl bg-sage-soft px-4 py-3 text-sm font-semibold text-sage-strong">
+        <p role="status" className="mt-4 rounded-xl bg-tint-soft px-4 py-3 text-sm font-semibold text-tint-strong">
           {notice}
         </p>
       )}

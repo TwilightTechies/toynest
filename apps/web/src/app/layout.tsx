@@ -1,12 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Geist_Mono, Nunito_Sans } from "next/font/google";
+import { Geist_Mono, Nunito_Sans, Poppins } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { DEFAULT_THEME, themeBootScript } from "@/lib/theme";
 import "./globals.css";
 
 // Self-hosted at build time by next/font: no request to Google from the shopper's browser.
-const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], weight: ["500", "600"] });
+const poppins = Poppins({ variable: "--font-poppins", subsets: ["latin"], weight: ["600", "700"] });
 const nunitoSans = Nunito_Sans({ variable: "--font-nunito", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
@@ -15,8 +15,8 @@ export const metadata: Metadata = {
   description: "Wooden toys, personalised gifts and stationery for little hands.",
 };
 
-// Light is the default theme, so the browser bar matches it (the cream background token).
-export const viewport: Viewport = { themeColor: "#fbf7f0" };
+// Light is the default theme, so the browser bar matches it (the white background token).
+export const viewport: Viewport = { themeColor: "#ffffff" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -24,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       // Light by default, also without JS; the boot script switches to a stored Dark or Auto choice.
       data-theme={DEFAULT_THEME}
-      className={`${fraunces.variable} ${nunitoSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${poppins.variable} ${nunitoSans.variable} ${geistMono.variable} h-full antialiased`}
       // The boot script may add data-theme before React hydrates; that difference is expected.
       suppressHydrationWarning
     >
